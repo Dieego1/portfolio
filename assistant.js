@@ -493,8 +493,8 @@
         en: ['languages', 'language', 'english', 'spanish', 'speak']
       },
       answer: {
-        es: 'Español: nativo. Inglés: intermedio, nivel B1 (lectura fluida de documentación técnica).',
-        en: 'Spanish: native. English: intermediate, B1 level (fluent reading of technical documentation).'
+        es: 'Español: nativo. Inglés: intermedio-avanzado, nivel B2 (lectura fluida de documentación técnica).',
+        en: 'Spanish: native. English: upper-intermediate, B2 level (fluent reading of technical documentation).'
       }
     },
     {

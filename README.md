@@ -149,7 +149,7 @@ Frameworks:    AngularJS · Bootstrap
 Herramientas:  Git · GitHub · VS Code · XAMPP
 Conceptos:     REST APIs · POO · Auth JWT · MVC · CRUD · Scrum
 IA Aplicada:   Claude (Anthropic) · GitHub Copilot
-Idiomas:       Español (nativo) · Inglés B1
+Idiomas:       Español (nativo) · Inglés B2
 ```
 
 ---
